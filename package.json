@@ -38,7 +38,7 @@
     "format": "biome check --write ."
   },
   "dependencies": {
-    "@fontsource/fira-code": "5.3.0",
+    "@fontsource/fira-code": "5.3.1",
     "@slidev/types": "^52.0.0"
   },
   "devDependencies": {
